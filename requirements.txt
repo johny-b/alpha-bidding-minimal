@@ -1,0 +1,3 @@
+torch
+numpy
+endplay  # optional: only for making new boards (1_get_boards.py --generate / --check)
